@@ -1,0 +1,18 @@
+/* Only the courtyard screen is fitted; other pages and the start artwork retain their layout. */
+#courtyard-screen .courtyard-title{width:150px;line-height:0;letter-spacing:0}
+#courtyard-screen .courtyard-title svg{display:block;width:100%;height:auto;filter:drop-shadow(0 1px 3px #18291c)}
+.handheld-landscape #courtyard-screen .courtyard-title{width:108px;flex-shrink:0}
+.handheld-landscape body[data-view="home"].courtyard-active{height:var(--courtyard-height,100dvh);min-height:0;overflow:hidden;overscroll-behavior:none}
+.handheld-landscape #courtyard-screen{height:var(--courtyard-height,100dvh);position:relative;overflow:hidden}
+.handheld-landscape #courtyard-screen header{position:absolute;inset:0 0 auto;z-index:2;min-height:48px;padding:4px 12px;gap:12px;flex-wrap:nowrap;background:linear-gradient(#18271e80,transparent);pointer-events:none}
+.handheld-landscape #courtyard-screen header button{pointer-events:auto;background:rgba(117,143,119,.46)!important;border-color:#e4d7ad80!important;color:#fff5de;text-shadow:0 1px 3px #263c2e;box-shadow:none;backdrop-filter:blur(5px);-webkit-backdrop-filter:blur(5px)}
+.handheld-landscape #courtyard-screen header h1{text-shadow:0 2px 5px #17261e,0 0 12px #17261e}
+.handheld-landscape #courtyard-screen header h1{font-size:22px;letter-spacing:3px;white-space:nowrap}
+.handheld-landscape #courtyard-screen header p{display:none}
+.handheld-landscape #courtyard-screen .header-controls{gap:8px;align-items:center;min-width:0}
+.handheld-landscape #courtyard-screen header button{white-space:nowrap;font-size:14px!important;min-height:40px;padding:6px 10px!important}
+.handheld-landscape #courtyard-screen .viewport{position:absolute;inset:0;min-height:0;min-width:0;overflow:hidden;display:block}
+.handheld-landscape #courtyard-screen .scene{position:absolute;left:var(--courtyard-scene-x,0px);top:var(--courtyard-scene-y,0px);width:var(--courtyard-scene-width,100%);height:var(--courtyard-scene-height,100%);max-width:none;margin:0;aspect-ratio:1672/941}
+.handheld-landscape #courtyard-screen .scene>img{object-fit:contain}
+.handheld-landscape #courtyard-screen .tag{font-size:14px;padding:5px 8px}
+@media(max-width:700px){.handheld-landscape #courtyard-screen header{padding:4px 8px;gap:8px}.handheld-landscape #courtyard-screen header h1{font-size:20px;letter-spacing:1px}.handheld-landscape #courtyard-screen .header-controls{gap:6px}.handheld-landscape #courtyard-screen header button{padding:6px 8px!important}}

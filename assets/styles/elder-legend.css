@@ -1,0 +1,52 @@
+/* Keep the menu above the tabletop, including after the identity is revealed. */
+.choices{top:7%;right:4%;width:44%;max-height:31%;grid-template-columns:1fr 1fr;gap:7px;padding:12px;scrollbar-width:thin}
+.choices button{font-size:clamp(12px,1.05vw,17px);padding:8px 12px;min-width:0}
+.choices .legend-entry{grid-column:1/-1;background:#344d3e;border-color:#b5995b;font-family:KaiTi,serif;font-size:clamp(17px,1.5vw,24px);padding:11px 15px;display:flex;justify-content:space-between;align-items:center}
+.legend-entry::after{content:'民间故事';font:12px 'Microsoft YaHei',sans-serif;color:#e4cc97;letter-spacing:2px}
+.choices .courtyard-link{background:transparent;border-color:transparent;color:#705c3e;text-align:right}
+#legend-dialog{width:min(1080px,94vw);padding:26px;background:#fff2dc;max-height:92dvh}
+.legend-header{display:flex;align-items:start;justify-content:space-between;gap:20px;border-bottom:1px solid #c5a36c66;padding-bottom:16px}
+.legend-kicker{color:#806b4b;font-size:13px;letter-spacing:3px;margin-bottom:9px}
+#legend-dialog h2{font-size:32px;margin:0}
+.legend-header button{flex-shrink:0;background:transparent;color:#5c4931}
+.legend-book{display:grid;grid-template-columns:1.1fr 1fr;gap:30px;margin:22px 0;align-items:center}
+.legend-cover{position:relative;aspect-ratio:4/3;overflow:hidden;border-radius:10px;background:#344d3e}
+#legend-dialog .legend-cover img{width:100%;height:100%;max-height:none;object-fit:cover;object-position:70% center;border-radius:0}
+.legend-cover-note{position:absolute;bottom:0;left:0;right:0;background:#263b32dc;color:#fff0d3;padding:14px 18px;font-size:13px;line-height:1.6}
+.legend-page-label{font-size:13px;color:#8a7453;letter-spacing:2px}
+#legend-heading{font:30px KaiTi,serif;color:#344d3e;margin:14px 0}
+#legend-text{font-size:17px;line-height:2.05;margin:0}
+.legend-caption{margin-top:20px;padding-top:14px;border-top:1px solid #c5a36c66;color:#79664c;font-size:13px;line-height:1.7}
+.legend-chapters{display:flex;gap:8px;flex-wrap:wrap;border-top:1px solid #c5a36c66;padding-top:18px}
+.legend-chapters button{flex:1;white-space:nowrap;padding:9px;background:transparent;color:#6c593d;border-color:#c5a36c88;font-size:14px}
+.legend-chapters button[aria-current=true]{background:#344d3e;color:#fff0d3}
+.legend-controls{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:18px}
+.legend-controls span{color:#806b4b;font-size:13px}
+.legend-controls button:disabled{opacity:.4;cursor:default}
+@media(max-width:700px){.legend-book{grid-template-columns:1fr;gap:16px}.legend-cover{aspect-ratio:16/7}#legend-dialog{padding:18px}#legend-dialog h2{font-size:27px}#legend-text{font-size:16px}.choices{padding:6px;gap:4px}.choices button{padding:5px 7px}.choices .legend-entry{padding:6px 8px}.legend-entry::after{font-size:10px}.legend-controls span{max-width:45%;font-size:12px}}
+/* Picture-book motion: slow camera moves and quiet environmental layers. */
+#legend-dialog{width:min(1220px,95vw)}
+.legend-book{grid-template-columns:minmax(0,1.55fr) minmax(230px,1fr);gap:26px}
+#legend-dialog .legend-cover{aspect-ratio:4/3;isolation:isolate}
+#legend-dialog #legend-art{object-position:center;animation:legend-camera-in 16s ease-in-out both;animation-play-state:paused;transform-origin:50% 45%;will-change:transform}
+#legend-stage[data-scene="2"] #legend-art{animation-name:legend-camera-pan}
+#legend-stage[data-scene="3"] #legend-art,#legend-stage[data-scene="5"] #legend-art{animation-name:legend-camera-out}
+#legend-stage.is-playing #legend-art{animation-play-state:running}
+.legend-atmosphere,.legend-light{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.legend-light{background:radial-gradient(ellipse at 80% 10%,#ffd68b33,transparent 65%);mix-blend-mode:screen;animation:legend-glow 6s ease-in-out infinite alternate;animation-play-state:paused}
+.legend-atmosphere i{position:absolute;top:-10%;width:4px;height:4px;border-radius:50%;background:#ffe0a6;opacity:0;animation:legend-drift 9s linear infinite;animation-play-state:paused}
+[data-scene="0"] .legend-atmosphere i{background:#fff;width:5px;height:5px;filter:blur(.4px)}
+[data-scene="3"] .legend-atmosphere i{background:#be7d31;width:9px;height:5px;border-radius:90% 0 90% 0}
+[data-scene="4"] .legend-atmosphere i{background:#ffc36c;animation-direction:reverse}
+[data-scene="2"] .legend-atmosphere i{width:35px;height:35px;filter:blur(14px);background:#fff3d6;animation-direction:reverse}
+.is-playing .legend-atmosphere i,.is-playing .legend-light{animation-play-state:running}
+#legend-subtitle{font-size:clamp(15px,1.2vw,19px);text-align:center;line-height:1.65;padding:20px 20px 15px;background:linear-gradient(transparent,#14271be8);text-shadow:0 1px 3px #000;min-height:78px;display:flex;align-items:end;justify-content:center}
+.legend-timeline{height:3px;background:#d6c8ae;margin-top:18px;overflow:hidden;border-radius:3px}.legend-timeline span{display:block;height:100%;width:0;background:#48674d;transition:width .4s ease}
+.legend-controls{flex-wrap:wrap;justify-content:center;margin-top:14px}.legend-controls button{font-size:14px;padding:8px 14px}.legend-controls #legend-play{min-width:110px;background:#344d3e}#legend-status{font-size:12px!important;color:#806b4b;text-align:center;margin:10px 0 0!important;line-height:1.6!important}
+@keyframes legend-camera-in{from{transform:scale(1)}to{transform:scale(1.09) translate(-1%,1%)}}
+@keyframes legend-camera-out{from{transform:scale(1.1)}to{transform:scale(1)}}
+@keyframes legend-camera-pan{from{transform:scale(1.08) translate(1%,0)}to{transform:scale(1.08) translate(-2%,0)}}
+@keyframes legend-drift{0%{transform:translate(0,0) rotate(0);opacity:0}15%{opacity:.65}85%{opacity:.45}100%{transform:translate(42px,480px) rotate(180deg);opacity:0}}
+@keyframes legend-glow{from{opacity:.3}to{opacity:.85}}
+@media(max-width:700px){.legend-book{grid-template-columns:1fr}#legend-dialog .legend-cover{aspect-ratio:4/3;max-height:55dvh}.legend-controls{gap:6px}.legend-controls button{padding:7px 10px}#legend-text{line-height:1.8}.legend-caption{margin-top:12px}}
+@media(prefers-reduced-motion:reduce){#legend-dialog #legend-art,.legend-atmosphere i,.legend-light{animation:none!important}.legend-timeline span{transition:none}}

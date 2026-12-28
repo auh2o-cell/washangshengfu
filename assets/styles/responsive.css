@@ -1,0 +1,306 @@
+/* Original landscape scene layout. Touch-device rotation is handled by landscape.html. */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+.mobile-nav{display:none}
+.elder-art,.museum-art,.work-surface{display:contents}
+.museum-art>img{width:100%;height:100%;display:block}
+button,a,summary{touch-action:manipulation}
+dialog{overscroll-behavior:contain}
+/* Mobile uses a true landscape viewport: type remains in real CSS pixels. */
+.handheld-landscape body{font-size:16px}
+.handheld-landscape header{height:auto;min-height:48px;padding:4px 12px;gap:8px;flex-wrap:wrap}
+.handheld-landscape header h1{font-size:22px;letter-spacing:1px}
+.handheld-landscape header button,.handheld-landscape header a{font-size:14px!important;min-height:40px;padding:8px 10px!important;display:inline-flex;align-items:center}
+.handheld-landscape button,.handheld-landscape summary{min-height:40px}
+.handheld-landscape .start-copy{top:6%;left:4%;width:48%}
+.handheld-landscape .start-copy h1.title{width:82%}
+.handheld-landscape .start-copy .details{margin:12px 0 16px;gap:10px}
+.handheld-landscape .start-copy .seal{width:34px}
+.handheld-landscape .start-copy .words{padding-left:10px}
+.handheld-landscape .start-copy .heritage{font-size:16px;line-height:1.5;letter-spacing:0}
+.handheld-landscape .start-copy .person{font-size:14px;line-height:1.5;letter-spacing:0}
+.handheld-landscape .start-copy .start-button{font-size:23px;min-height:44px;padding:8px 24px}
+.handheld-landscape .start-foot{font-size:12px;bottom:1%}
+.handheld-landscape body[data-view="elder"] .choices{top:3%;width:48%;right:2%;max-height:58%;padding:8px;gap:6px}
+.handheld-landscape body[data-view="elder"] .choices button{font-size:16px;line-height:1.4;padding:8px;min-height:42px}
+.handheld-landscape body[data-view="elder"] .choices .legend-entry{font-size:20px;padding:9px}
+.handheld-landscape .legend-entry::after{display:none}
+.handheld-landscape .dialogue{height:30%;padding:8px 14px}
+.handheld-landscape #speech{font-size:16px;line-height:1.65;margin:4px 0;min-height:0}
+.handheld-landscape .dialogue-top span{font-size:12px}
+.handheld-landscape .dialogue-bottom button{font-size:15px;padding:7px 12px}
+.handheld-landscape .objects button{font-size:14px;padding:7px;top:60%;min-height:36px}
+.handheld-landscape dialog,.handheld-landscape #legend-dialog,.handheld-landscape dialog.cat-exploring{width:96vw;max-height:94dvh;padding:12px;overflow:auto;scrollbar-width:thin}
+.handheld-landscape dialog p,.handheld-landscape .copy p,.handheld-landscape .cat-explanation p{font-size:16px;line-height:1.75}
+.handheld-landscape .legend-header{padding-bottom:8px;gap:10px}
+.handheld-landscape #legend-dialog h2{font-size:24px}
+.handheld-landscape .legend-kicker{font-size:12px;margin-bottom:3px}
+.handheld-landscape .legend-book{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(220px,1fr);gap:16px;margin:12px 0;align-items:start}
+.handheld-landscape #legend-dialog .legend-cover{max-height:none;aspect-ratio:4/3}
+.handheld-landscape #legend-subtitle{font-size:16px;line-height:1.5;padding:16px 10px 10px;min-height:0}
+.handheld-landscape #legend-heading{font-size:24px;margin:8px 0}
+.handheld-landscape #legend-text{font-size:16px;line-height:1.8}
+.handheld-story-notes{font-size:14px;line-height:1.7}
+.handheld-story-notes summary{cursor:pointer;padding:10px 0;color:#344d3e;font-weight:600}
+.handheld-landscape .legend-caption{font-size:13px}
+.handheld-landscape .legend-chapters{gap:6px;padding-top:10px}
+.handheld-landscape .legend-chapters button{flex:1 0 90px;font-size:14px;min-height:40px;padding:8px}
+.handheld-landscape .legend-controls{position:sticky;bottom:-12px;background:#fff2dc;padding:8px 0;margin:8px 0 0;z-index:5;flex-wrap:wrap;gap:8px}
+.handheld-landscape .legend-controls button{font-size:15px;min-height:42px;padding:8px 12px}
+.handheld-landscape .guide button{font-size:16px;min-height:44px;padding:10px 14px}
+.handheld-landscape .welcome{padding:10px 16px}.handheld-landscape .welcome h2{font-size:25px}
+.handheld-landscape .welcome p,.handheld-landscape .welcome small{font-size:13px}
+.handheld-landscape .exhibit-layout{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
+.handheld-landscape .tabs button{font-size:14px;min-height:40px}
+.handheld-landscape .cat-explorer-layout{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+.handheld-landscape .cat-explanation{padding:10px}.handheld-landscape .cat-explanation h3{font-size:24px}
+.handheld-landscape .instruction{top:2%;padding:6px 12px;left:24%;width:52%}
+.handheld-landscape .instruction h2{font-size:22px;margin:3px 0}
+.handheld-landscape .instruction p{font-size:15px;line-height:1.5}
+.handheld-landscape .instruction small{font-size:12px}
+.handheld-landscape .status{bottom:3%;padding:8px 12px;gap:10px}
+.handheld-landscape .meter{font-size:14px}.handheld-landscape .status button{font-size:16px;min-height:42px}
+.handheld-landscape .conversation{left:16%;right:16%;top:48%;padding:10px 14px;max-height:50%;overflow:auto}
+.handheld-landscape .conversation p{font-size:17px;line-height:1.6}
+.handheld-landscape .conversation .choices button{font-size:16px;min-height:42px}
+.handheld-landscape .conversation small,.handheld-landscape .elder-hit span{font-size:14px}
+.handheld-landscape .panel{width:min(640px,94%);padding:14px;max-height:100%;overflow:auto}
+.handheld-landscape .panel #message,.handheld-landscape .panel .rule-control{font-size:16px;line-height:1.6}
+.handheld-landscape .panel .rule-details p{font-size:14px;line-height:1.7}
+.handheld-landscape .rule-item,.handheld-landscape .rule-item strong{font-size:14px}
+.handheld-landscape .controls button{min-height:44px;font-size:20px}
+.handheld-landscape .hud{font-size:16px}.handheld-landscape #feedback{font-size:14px}
+.handheld-landscape .panel .primary{position:sticky;bottom:0;min-height:44px;font-size:18px}
+.handheld-landscape .description .copy{font-size:16px;line-height:1.75}
+.handheld-landscape .work-card .card-caption,.handheld-landscape .thumbnails span{font-size:14px}
+.handheld-landscape .hint{font-size:14px;line-height:1.6}
+@media(max-width:720px){
+ .handheld-landscape .legend-book,.handheld-landscape .exhibit-layout,.handheld-landscape .cat-explorer-layout{grid-template-columns:minmax(0,1fr)}
+ .handheld-landscape .legend-cover{width:min(100%,440px);justify-self:center}
+ .handheld-landscape .start-copy .seal{display:none}
+ .handheld-landscape .start-copy .words{padding:0;border:0}
+ .handheld-landscape .start-copy .details{margin:8px 0}
+ .handheld-landscape .start-copy h1.title{width:70%}
+ .handheld-landscape body[data-view="elder"] .choices{grid-template-columns:1fr;width:43%}
+ .handheld-landscape body[data-view="elder"] .choices .legend-entry{grid-column:auto}
+}
+/* Phone landscape: reserve actual layout space instead of stacking enlarged overlays. */
+.handheld-landscape body{min-width:0;max-width:100%;min-height:100dvh;height:auto;overflow:auto}
+.handheld-landscape header>*{min-width:0}
+.handheld-landscape body[data-view="workshop"] .foot{left:0;right:0;width:auto;white-space:normal;padding:0 8px}
+.handheld-landscape .start-copy .heritage{font-weight:500;color:#385244}
+.handheld-landscape .start-copy .person{font-weight:400;color:#425b4c}
+.handheld-landscape .start-copy .person strong{font-weight:500}
+.handheld-landscape .start-copy .words p{text-shadow:0 1px 3px #fff9e6aa}
+.handheld-landscape body[data-view="elder"] .scene{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(235px,1fr);grid-template-areas:'art choices' 'objects choices' 'dialogue choices';gap:10px;width:calc(100% - 24px);aspect-ratio:auto;margin:8px 12px;overflow:visible;border:0;background:transparent;align-items:start}
+.handheld-landscape .elder-art{grid-area:art;display:block;position:relative;aspect-ratio:16/9;overflow:hidden;border-radius:10px}
+.handheld-landscape .elder-art .background{display:block;width:100%;height:100%;object-fit:contain}
+.handheld-landscape body[data-view="elder"] .choices{grid-area:choices;position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1fr);width:100%;max-height:none;overflow:visible;margin:0;padding:10px;gap:8px;align-self:start}
+.handheld-landscape body[data-view="elder"] .choices button{width:100%;min-width:0;white-space:normal;overflow-wrap:anywhere;line-height:1.5;padding:9px 12px;min-height:44px;height:auto}
+.handheld-landscape body[data-view="elder"] .choices .legend-entry{grid-column:auto;font-size:20px}
+.handheld-landscape body[data-view="elder"] .objects{grid-area:objects;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;padding:0}
+.handheld-landscape body[data-view="elder"] .objects button{position:static;min-width:0;min-height:42px;white-space:normal;overflow-wrap:anywhere;padding:8px 3px;box-shadow:none;line-height:1.5}
+.handheld-landscape body[data-view="elder"] .dialogue{grid-area:dialogue;position:relative;z-index:2;inset:auto;width:100%;height:auto;min-height:120px;margin:0;padding:14px;overflow:visible}
+.handheld-landscape body[data-view="elder"] .dialogue-top{flex-wrap:wrap;gap:6px}
+.handheld-landscape body[data-view="elder"] #speech{flex:none;overflow:visible;max-height:none;white-space:normal;overflow-wrap:anywhere;line-height:1.75;margin:10px 0}
+.handheld-landscape body[data-view="elder"] .dialogue-bottom{flex-wrap:wrap}
+.handheld-landscape body[data-view="elder"] footer:empty{display:none}
+/* Both the overview title and navigation have their own rows, outside the photograph. */
+.handheld-landscape body[data-view="museum"] .gallery{display:grid;grid-template-columns:minmax(0,1fr);width:calc(100% - 24px);aspect-ratio:auto;margin:8px 12px;overflow:visible;gap:10px}
+.handheld-landscape .gallery .welcome{grid-row:1;position:static;margin:0;padding:10px 16px;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.handheld-landscape .gallery .welcome h2{font-size:24px;margin:0}.handheld-landscape .gallery .welcome small{display:none}
+.handheld-landscape .gallery .welcome p{font-size:14px;margin:0}
+.handheld-landscape .museum-art{grid-row:2;display:block;position:relative;aspect-ratio:16/9;width:min(100%,760px);justify-self:center;overflow:hidden;border-radius:10px}
+.handheld-landscape .gallery .guide{grid-row:3;position:static;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.handheld-landscape .gallery .guide button{white-space:normal;min-width:0;min-height:44px}
+.handheld-landscape .gallery .prototype{grid-row:4;position:static;font-size:12px;padding:0}
+/* No sticky action may cover rules or narration. The whole panel can scroll. */
+.handheld-landscape body[data-view="roof"] #overlay{position:fixed;inset:0;z-index:30;padding:12px;overflow:auto;align-items:start}
+.handheld-landscape body[data-view="roof"] .panel{margin:auto;width:min(680px,100%);max-height:none;height:auto;overflow:visible;padding:18px 22px}
+.handheld-landscape .panel .primary{position:static;display:block;margin:18px auto 0}
+.handheld-landscape .panel .return{display:block;margin:10px auto 0;padding:10px;font-size:14px}
+.handheld-landscape .legend-controls{position:static;margin-top:12px;padding:8px 0;z-index:auto}
+.handheld-landscape #legend-dialog .legend-book{grid-template-columns:minmax(0,.85fr) minmax(0,1fr);gap:18px;align-items:start}
+.handheld-landscape #legend-dialog .legend-cover{width:min(100%,300px);max-height:none;aspect-ratio:4/3;justify-self:center}
+.handheld-landscape #legend-subtitle{font-size:15px;padding:12px 10px 8px;line-height:1.5}
+.handheld-landscape dialog{overflow-wrap:anywhere}
+.handheld-landscape .rule-items,.handheld-landscape .exhibit-layout>*,.handheld-landscape .legend-book>*{min-width:0}
+@media(max-width:680px){
+ .handheld-landscape body[data-view="elder"] .scene{grid-template-columns:minmax(0,1.1fr) minmax(210px,1fr);gap:8px}
+ .handheld-landscape body[data-view="elder"] .objects{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .handheld-landscape #legend-dialog .legend-book{grid-template-columns:minmax(0,1fr)}
+}
+
+/* ===== 榕荫听语 · 手机横屏同构布局 =====
+   与电脑端共用同一构图：整屏画面 + 底部通栏对白卡 + 右侧选项浮层。
+   用网格分区代替叠加定位：选项占右列、物件占左下、对白占底部通栏，
+   行高自动分配，因此任何屏高下都不会互相重叠或遮挡。
+   字号固定用真实 CSS 像素（正文 15–16px），保证手机上看得清。 */
+@media (max-width:1100px),(max-height:580px){
+ .handheld-landscape body[data-view="elder"]{height:100vh;height:100dvh;max-height:100vh;max-height:100dvh;overflow:hidden;display:flex;flex-direction:column;align-items:stretch;font-size:16px}
+ .handheld-landscape body[data-view="elder"] header{width:100%;height:auto;min-height:0;flex:0 0 auto;flex-wrap:nowrap;padding:5px 10px;gap:8px;align-items:center;justify-content:space-between}
+ .handheld-landscape body[data-view="elder"] header h1{font-size:17px;letter-spacing:2px;white-space:nowrap;flex:0 0 auto}
+ .handheld-landscape body[data-view="elder"] header div{display:flex;gap:6px;flex:0 0 auto;min-width:0;overflow:hidden}
+ .handheld-landscape body[data-view="elder"] header a,
+ .handheld-landscape body[data-view="elder"] header button{font-size:12px!important;line-height:1.25;padding:6px 9px!important;min-height:34px;white-space:nowrap;flex:0 0 auto}
+ .handheld-landscape body[data-view="elder"] .scene:has(> .choices[hidden]){grid-template-columns:minmax(0,1fr) 0}
+ /* 场景：上半区左画面 / 右选项，下半区通栏对白。画面完整可见，不再被对白卡压住桌面 */
+ .handheld-landscape body[data-view="elder"] .scene{position:relative;flex:1 1 0;width:100%;max-width:none;min-height:0;height:auto;aspect-ratio:auto;margin:0;border:0;border-radius:0;overflow:hidden;background:#26362e;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,38%);grid-template-rows:minmax(0,1fr) auto;grid-template-areas:"art choices" "dialogue dialogue";gap:8px;padding:8px;align-items:stretch}
+ .handheld-landscape body[data-view="elder"] .elder-art{grid-area:art;position:relative;display:block;height:100%;width:auto;max-width:100%;min-width:0;min-height:0;aspect-ratio:16/9;justify-self:center;align-self:center;overflow:hidden;border-radius:10px;border:1px solid #9d8156;background:#1d2822;box-shadow:0 6px 18px #16211b99}
+ .handheld-landscape body[data-view="elder"] .elder-art .background{display:block;width:100%;height:100%;object-fit:contain;object-position:center}
+ /* 底部通栏对白卡：正文 16px，过长时卡内滚动，高度受限不挤占画面 */
+ .handheld-landscape body[data-view="elder"] .dialogue{grid-area:dialogue;position:relative;z-index:2;left:auto;right:auto;bottom:auto;top:auto;width:auto;height:auto;max-height:none;min-height:0;margin:0;padding:8px 12px;border:2px solid #c4a16d;border-radius:12px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 6px 24px #34251966}
+ .handheld-landscape body[data-view="elder"] .dialogue-top{flex-wrap:nowrap;align-items:baseline;gap:6px;row-gap:0}
+ .handheld-landscape body[data-view="elder"] .dialogue strong{font-size:17px;line-height:1.25;flex:0 0 auto}
+ .handheld-landscape body[data-view="elder"] .dialogue-top span{font-size:11px;line-height:1.2;margin-left:auto;flex:0 1 auto;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+ .handheld-landscape body[data-view="elder"] #speech{flex:0 1 auto;min-height:0;max-height:4.2em;overflow:auto;font-size:16px;line-height:1.5;margin:3px 0 5px;white-space:normal;overflow-wrap:anywhere;overscroll-behavior:contain}
+ .handheld-landscape body[data-view="elder"] .dialogue-bottom{flex-wrap:nowrap;align-items:center;justify-content:space-between;gap:8px}
+ .handheld-landscape body[data-view="elder"] .dialogue small{display:block;font-size:10px;line-height:1.3;flex:1 1 auto;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#937d60}
+ .handheld-landscape body[data-view="elder"] .dialogue-bottom button{font-size:14px;line-height:1.2;padding:7px 13px;min-height:34px;flex:0 0 auto}
+ /* 选项浮层：右列，行高即网格行高，绝不压到画面与对白 */
+ .handheld-landscape body[data-view="elder"] .choices{grid-area:choices;position:relative;z-index:2;left:auto;right:auto;top:auto;bottom:auto;width:auto;height:auto;max-height:100%;margin:0;padding:8px;gap:6px;display:grid;align-content:start;grid-template-columns:minmax(0,1fr);overflow:auto;border-radius:12px;overscroll-behavior:contain;align-self:start;justify-self:stretch}
+ .handheld-landscape body[data-view="elder"] .choices button{width:100%;min-width:0;height:auto;min-height:40px;font-size:15px;line-height:1.35;text-align:left;padding:7px 10px;white-space:normal;overflow-wrap:anywhere}
+ .handheld-landscape body[data-view="elder"] .choices .legend-entry{grid-column:auto;font-size:16px;min-height:44px}
+ /* 桌上物件：贴回画面里物件本身的位置（而不是排成一行），点哪里看哪里 */
+ .handheld-landscape body[data-view="elder"] .objects{position:absolute;inset:0;display:block;padding:0;pointer-events:none;z-index:3}
+ .handheld-landscape body[data-view="elder"] .objects button{position:absolute;top:63%;left:auto;transform:translate(-50%,0);width:auto;min-width:0;height:auto;min-height:0;font-size:12px;line-height:1.2;padding:4px 7px;white-space:nowrap;border-radius:6px;box-shadow:0 0 12px #ffdc7a88;pointer-events:auto}
+ .handheld-landscape body[data-view="elder"] .objects .photo{left:28%}
+ .handheld-landscape body[data-view="elder"] .objects .tile{left:50%}
+ .handheld-landscape body[data-view="elder"] .objects .clay{left:70%}
+ .handheld-landscape body[data-view="elder"] .objects .cat{left:88%}
+ .handheld-landscape body[data-view="elder"] footer{display:none}
+}
+@media (max-width:1100px) and (max-height:420px){
+ .handheld-landscape body[data-view="elder"] header h1{font-size:15px;letter-spacing:0}
+ .handheld-landscape body[data-view="elder"] header a,
+ .handheld-landscape body[data-view="elder"] header button{font-size:11px!important;padding:5px 7px!important;min-height:30px}
+ .handheld-landscape body[data-view="elder"] .choices button{min-height:34px;font-size:14px;padding:6px 9px}
+ .handheld-landscape body[data-view="elder"] .dialogue{padding:7px 11px}
+ .handheld-landscape body[data-view="elder"] #speech{font-size:15px;line-height:1.55;max-height:5.6em}
+ .handheld-landscape body[data-view="elder"] .objects button{min-height:0;font-size:11px;padding:3px 6px}
+}
+
+
+/* ===== 非遗展馆 · 手机横屏展览页：统一左图右文（人物与传承 / 材料与技艺） ===== */
+@media (max-width:1100px),(max-height:580px){
+ .handheld-landscape body[data-view="museum"] dialog .exhibit-layout{grid-template-columns:minmax(0,.82fr) minmax(0,1fr);gap:16px;align-items:start}
+ .handheld-landscape body[data-view="museum"] dialog .exhibit-photo{padding:8px}
+ .handheld-landscape body[data-view="museum"] dialog .exhibit-photo img{width:100%;height:min(44dvh,300px);max-height:none;object-fit:cover;object-position:center}
+ .handheld-landscape body[data-view="museum"] dialog .exhibit-photo figcaption{padding:8px 4px 2px;font-size:12px}
+ .handheld-landscape body[data-view="museum"] dialog .copy h3{font-size:24px;margin-bottom:10px}
+ .handheld-landscape body[data-view="museum"] dialog .timeline li{font-size:15px;line-height:1.7;padding-bottom:14px}
+ .handheld-landscape body[data-view="museum"] dialog .source{font-size:11px}
+}
+
+/* ===== 非遗展馆 · 作品柜：手机端两列卡片、图不超高、说明清晰 ===== */
+@media (max-width:1100px),(max-height:580px){
+ .handheld-landscape body[data-view="museum"] dialog[data-section="works"]{padding:14px 16px}
+ .handheld-landscape body[data-view="museum"] dialog[data-section="works"] .exhibit-header h2{font-size:22px;margin:4px 0 8px}
+ .handheld-landscape body[data-view="museum"] dialog[data-section="works"] .tabs{padding:4px 0 12px;gap:6px}
+ .handheld-landscape body[data-view="museum"] dialog[data-section="works"] .tabs button{font-size:13px;padding:7px 12px}
+ .handheld-landscape body[data-view="museum"] dialog[data-section="works"] .copy{margin:0 0 12px}
+ .handheld-landscape body[data-view="museum"] dialog[data-section="works"] .copy h3{font-size:21px;margin:0 0 7px}
+ .handheld-landscape body[data-view="museum"] dialog[data-section="works"] .copy p{font-size:14px;line-height:1.7;margin:0}
+ /* 卡片：两列并排，图片定高（contain 不裁切造型） */
+ .handheld-landscape body[data-view="museum"] .work-grid,
+ .handheld-landscape body[data-view="museum"] .work-grid.masterpieces,
+ .handheld-landscape body[data-view="museum"] .work-grid.traditional,
+ .handheld-landscape body[data-view="museum"] .work-grid.innovations{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+ .handheld-landscape body[data-view="museum"] .work-card{grid-column:auto}
+ .handheld-landscape body[data-view="museum"] .work-card-wide{grid-column:1/-1}
+ .handheld-landscape body[data-view="museum"] .work-card-wide:has(.work-images:not(.triptych)){grid-column:auto}
+ .handheld-landscape body[data-view="museum"] .work-images{padding:7px;gap:6px}
+ .handheld-landscape body[data-view="museum"] .work-images img,
+ .handheld-landscape body[data-view="museum"] .masterpieces .work-images img{height:min(34dvh,200px);max-height:none;object-fit:contain;object-position:center;background:#efe2cc;border-radius:3px}
+ .handheld-landscape body[data-view="museum"] .work-images.paired{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .handheld-landscape body[data-view="museum"] .work-images.triptych{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .handheld-landscape body[data-view="museum"] .work-images.triptych img{height:min(19dvh,104px)}
+ .handheld-landscape body[data-view="museum"] .work-caption{padding:10px 11px}
+ .handheld-landscape body[data-view="museum"] .work-caption h3{font-size:17px;margin:0 0 5px}
+ .handheld-landscape body[data-view="museum"] .work-caption p{font-size:13px;line-height:1.65}
+ .handheld-landscape body[data-view="museum"] dialog[data-section="works"] .exhibit-footer{margin-top:14px;padding-top:10px;font-size:12px}
+}
+@media (max-width:700px){
+ .handheld-landscape body[data-view="museum"] .work-grid,
+ .handheld-landscape body[data-view="museum"] .work-grid.masterpieces{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+/* ===== 展馆大图查看 · 手机端留出安全边距，关闭键不被裁切 ===== */
+.handheld-landscape body[data-view="museum"] .work-lightbox{padding:18px 26px 14px}
+.handheld-landscape body[data-view="museum"] .work-lightbox-caption{font-size:15px}
+/* ===== 屋脊接福 · 手机端：规则与「开始守福」一屏看完，不用下滑 ===== */
+@media (max-width:1100px),(max-height:580px){
+ .handheld-landscape body[data-view="roof"] #overlay{padding:6px;overflow:hidden;align-items:center}
+ .handheld-landscape body[data-view="roof"] .panel{width:min(100%,780px);max-height:100%;overflow:auto;padding:8px 14px 10px;border-radius:12px;text-align:center}
+ .handheld-landscape body[data-view="roof"] .panel h2{font-size:21px;margin:0 0 4px;letter-spacing:2px}
+ .handheld-landscape body[data-view="roof"] #message{display:none}
+ .handheld-landscape body[data-view="roof"] #rules{display:grid;grid-template-columns:1fr 1fr;gap:6px 10px;align-items:start;text-align:left}
+ .handheld-landscape body[data-view="roof"] .rule-goal{grid-column:1/-1;margin:0;text-align:center;color:#3c5144}
+ .handheld-landscape body[data-view="roof"] .rule-goal>strong{font-size:15px;line-height:1.4}
+ .handheld-landscape body[data-view="roof"] .rule-goal em{font-size:1.3em}
+ .handheld-landscape body[data-view="roof"] .panel .rule-goal p{font-size:11px;margin:1px 0}
+ .handheld-landscape body[data-view="roof"] .rule-group{flex-direction:column;align-items:stretch;gap:4px;margin:0;padding:6px 8px}
+ .handheld-landscape body[data-view="roof"] .rule-group h3{font-size:12px;text-align:center;margin:0}
+ .handheld-landscape body[data-view="roof"] .rule-items{gap:4px}
+ .handheld-landscape body[data-view="roof"] .rule-item{flex-direction:column;gap:1px;font-size:11px;line-height:1.25;white-space:nowrap}
+ .handheld-landscape body[data-view="roof"] .rule-item canvas{width:26px;height:26px}
+ .handheld-landscape body[data-view="roof"] .rule-item strong{display:inline;font-size:11px}
+ .handheld-landscape body[data-view="roof"] .panel .rule-note{grid-column:1/-1;font-size:11px;margin:0;text-align:center;color:#80644c}
+ .handheld-landscape body[data-view="roof"] .panel .rule-control{grid-column:1/-1;font-size:12px;margin:2px 0 0;text-align:center}
+ .handheld-landscape body[data-view="roof"] .rule-details{grid-column:1/-1;margin:2px 0 6px;font-size:11px;text-align:center}
+ .handheld-landscape body[data-view="roof"] .rule-details>div{text-align:left;max-height:34dvh;overflow:auto}
+ .handheld-landscape body[data-view="roof"] #start{display:block;margin:2px auto 0;padding:9px 30px;min-width:180px;font-size:16px}
+ .handheld-landscape body[data-view="roof"] .return{margin-top:4px;font-size:11px}
+}
+@media (max-height:400px){
+ .handheld-landscape body[data-view="roof"] .panel{padding:6px 12px 8px}
+ .handheld-landscape body[data-view="roof"] .panel h2{font-size:18px;margin:0 0 2px}
+ .handheld-landscape body[data-view="roof"] .rule-group{padding:5px 6px}
+ .handheld-landscape body[data-view="roof"] .rule-item canvas{width:22px;height:22px}
+ .handheld-landscape body[data-view="roof"] #start{padding:8px 26px;font-size:15px}
+}@media (max-height:340px){
+ .handheld-landscape body[data-view="roof"] .panel{padding:5px 12px 6px}
+ .handheld-landscape body[data-view="roof"] .panel h2{font-size:17px;margin:0 0 2px}
+ .handheld-landscape body[data-view="roof"] #rules{gap:4px 8px}
+ .handheld-landscape body[data-view="roof"] .rule-goal>strong{font-size:14px}
+ .handheld-landscape body[data-view="roof"] .panel .rule-note,
+ .handheld-landscape body[data-view="roof"] .panel .rule-control{font-size:11px;margin:0}
+ .handheld-landscape body[data-view="roof"] .rule-details{margin:0 0 4px}
+ .handheld-landscape body[data-view="roof"] #start{padding:7px 24px;font-size:15px;min-width:160px}
+ .handheld-landscape body[data-view="roof"] .return{margin-top:2px;font-size:10px}
+}@media (max-height:300px){
+ .handheld-landscape body[data-view="roof"] .panel{padding:4px 10px 5px}
+ .handheld-landscape body[data-view="roof"] .panel h2{font-size:15px;margin:0}
+ .handheld-landscape body[data-view="roof"] .rule-goal>strong{font-size:13px}
+ .handheld-landscape body[data-view="roof"] .panel .rule-goal p{font-size:10px}
+ .handheld-landscape body[data-view="roof"] .rule-group{padding:4px 6px;gap:2px}
+ .handheld-landscape body[data-view="roof"] .rule-group h3{font-size:11px}
+ .handheld-landscape body[data-view="roof"] .rule-item canvas{width:20px;height:20px}
+ .handheld-landscape body[data-view="roof"] .rule-item,
+ .handheld-landscape body[data-view="roof"] .rule-item strong{font-size:10px}
+ .handheld-landscape body[data-view="roof"] .panel .rule-note,
+ .handheld-landscape body[data-view="roof"] .panel .rule-control,
+ .handheld-landscape body[data-view="roof"] .rule-details{font-size:10px}
+ .handheld-landscape body[data-view="roof"] #start{padding:6px 22px;font-size:14px;min-width:150px}
+ .handheld-landscape body[data-view="roof"] .return{margin-top:1px;font-size:9px}
+}
+/* ===== 屋脊接福 · 手机端左右键与底部排版 ===== */
+.handheld-landscape body[data-view="roof"] .controls{bottom:8px;left:8px;right:8px}
+.handheld-landscape body[data-view="roof"] .controls button{width:58px;height:58px;min-width:58px;min-height:58px}
+.handheld-landscape body[data-view="roof"] .controls button::before{width:19px;height:19px}
+.handheld-landscape body[data-view="roof"] .controls span{font-size:11px;padding:5px 12px;background:#24382be0}
+.handheld-landscape body[data-view="roof"] footer{display:none}
+/* ===== 瓦猫文创 · 手机端去掉空的引导区，卡片上移 ===== */
+@media(max-width:760px){
+ .handheld-landscape body[data-view="creative"] .intro{display:none}
+ .handheld-landscape body[data-view="creative"] main{margin-top:8px}
+}
+/* ===== 榕荫听语 · 极矮屏（约 300–360px 高）：对白与选项再压一档 ===== */
+@media (max-height:360px){
+ .handheld-landscape body[data-view="elder"] .dialogue{padding:6px 10px}
+ .handheld-landscape body[data-view="elder"] .dialogue strong{font-size:17px}
+ .handheld-landscape body[data-view="elder"] .dialogue small{display:none}
+ .handheld-landscape body[data-view="elder"] #speech{font-size:15px;line-height:1.5;max-height:4.8em;margin:2px 0 4px}
+ .handheld-landscape body[data-view="elder"] .dialogue-bottom button{min-height:32px;padding:6px 11px;font-size:13px}
+ .handheld-landscape body[data-view="elder"] .choices{padding:6px;gap:5px}
+ .handheld-landscape body[data-view="elder"] .choices button{min-height:36px;font-size:14px;padding:6px 9px}
+ .handheld-landscape body[data-view="elder"] .objects button{min-height:32px;font-size:12px}
+}

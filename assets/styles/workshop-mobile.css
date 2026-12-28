@@ -1,0 +1,24 @@
+.handheld-landscape:has(body[data-view="workshop"]){height:100%;overflow:hidden}
+.handheld-landscape body[data-view="workshop"]{position:fixed;inset:0;width:100%;height:var(--workshop-height,100dvh);min-height:0;max-height:var(--workshop-height,100dvh);overflow:hidden}
+.handheld-landscape body[data-view="workshop"]>.stage{position:absolute;inset:0;display:block;width:100%;height:100%;max-width:none;min-height:0;aspect-ratio:auto;margin:0;border:0;border-radius:0;overflow:hidden;background-size:cover;background-position:center}
+.handheld-landscape body[data-view="workshop"]>header{position:absolute;inset:0 0 auto;height:46px;min-height:0;z-index:10;padding:3px 8px;background:transparent;pointer-events:none}
+.handheld-landscape body[data-view="workshop"] header h1{display:none}
+.handheld-landscape body[data-view="workshop"] .selection{background-size:cover;background-position:center}
+.handheld-landscape .craft-menu{position:relative;margin:0 0 0 auto;pointer-events:auto}
+.handheld-landscape .craft-menu summary,.handheld-landscape .craft-menu button,.handheld-landscape .craft-menu a{background:rgba(117,143,119,.46)!important;border:1px solid #e4d7ad80!important;color:#fff5de;text-shadow:0 1px 3px #263c2e;box-shadow:none;border-radius:7px;backdrop-filter:blur(5px);-webkit-backdrop-filter:blur(5px);font-size:14px!important;min-height:40px;padding:6px 9px!important;white-space:nowrap}
+.handheld-landscape .craft-menu summary{display:flex;align-items:center;justify-content:center;list-style:none;width:40px;height:40px;cursor:pointer}
+.handheld-landscape .craft-menu summary::-webkit-details-marker{display:none}
+.handheld-landscape .craft-menu summary::after{content:'';border-left:6px solid transparent;border-right:6px solid transparent;border-top:8px solid #fff5de}
+.handheld-landscape .craft-menu[open] summary::after{transform:rotate(180deg)}
+.handheld-landscape .craft-menu-controls{position:absolute;right:46px;top:0;display:flex;gap:6px;width:max-content}
+.handheld-landscape .craft-menu:not([open]) .craft-menu-controls{display:none}
+.handheld-landscape .craft-menu summary:focus-visible{outline:2px solid #ffe3a1;outline-offset:2px}
+.craft-gesture{position:absolute;z-index:6;width:0;height:0;pointer-events:none}
+.craft-gesture>svg{position:absolute;width:32px;height:39px;left:-14px;top:-3px;filter:drop-shadow(0 2px 2px #35271980)}
+.craft-gesture-label{position:absolute;z-index:6;transform:translateX(-50%);pointer-events:none;font:14px/1.4 'Microsoft YaHei',sans-serif;white-space:nowrap;padding:4px 8px;border:1px solid #c4a16d;border-radius:7px;background:#fff0d9ed;color:#503725}
+.glaze-swatch{display:inline-block;width:12px;height:12px;border:1px solid #a99e8c;border-radius:50%;vertical-align:middle;margin-right:5px}
+.glaze-white{background:#eeeef0}.glaze-blue{background:#2c5e97}
+.stage[data-step="4"] .extra-actions{align-items:center;font-size:14px;gap:8px}.glaze-choice{white-space:nowrap;opacity:.5}.glaze-choice.active{opacity:1;font-weight:700}.glaze-choice.finished{opacity:.8}
+.handheld-landscape .stage[data-step="4"] .status{flex-wrap:wrap;gap:5px 10px}
+.handheld-landscape .stage[data-step="4"] .extra-actions{order:-1;width:100%;justify-content:center}
+.stage[data-step="6"] .cat-art svg{filter:drop-shadow(0 7px 5px #35221144) drop-shadow(0 -1px 1px #ffffff66)}

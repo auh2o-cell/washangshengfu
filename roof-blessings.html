@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>屋脊接福 · 瓦上生福</title><link rel="stylesheet" href="assets/styles/roof-blessings.css?v=20261228images1"><script src="assets/scripts/landscape-entry.js?v=20261228images1"></script></head>
+<body data-view="roof"><header><a href="index.html#courtyard">‹ 回到院落</a><h1>③ 屋脊接福</h1><button id="pause" disabled>暂停</button></header>
+<main id="stage"><img id="roof-cat-sprite" src="assets/images/roof-cat-green.webp" alt="" hidden><canvas id="game" width="1200" height="675" tabindex="0" aria-label="屋脊接福游戏。方向键或 A、D 左右移动瓦猫，接福避邪。"></canvas>
+<div class="hud"><span>福气 <b id="score">0</b><small>目标 200</small></span><span id="feedback" role="status">一只瓦猫，守一方屋脊</span><span>剩余 <b id="time">30</b> 秒</span></div>
+<div id="overlay"><section class="panel" aria-labelledby="title"><h2 id="title">屋脊接福</h2><p id="message">瓦猫立于屋脊，寄托守护屋宅、迎福避邪的愿望。</p><div id="rules">
+<div class="rule-goal"><strong><em>30</em> 秒 · 挑战 <em>200</em> 分</strong><p>达到 300 分，赢得「福满屋脊」</p></div>
+<section class="rule-group good" aria-label="接福气"><h3>接福气</h3><div class="rule-items"><div class="rule-item"><canvas id="rule-token-0" width="72" height="72" aria-hidden="true"></canvas><span>元宝 <strong>+20</strong></span></div><div class="rule-item"><canvas id="rule-token-1" width="72" height="72" aria-hidden="true"></canvas><span>铜钱 <strong>+10</strong></span></div><div class="rule-item"><canvas id="rule-token-2" width="72" height="72" aria-hidden="true"></canvas><span>福签 <strong>+15</strong></span></div></div></section><section class="rule-group bad" aria-label="躲邪气"><h3>躲邪气</h3><div class="rule-items"><div class="rule-item"><canvas id="rule-token-3" width="72" height="72" aria-hidden="true"></canvas><span>乌云 <strong>减速</strong></span></div><div class="rule-item"><canvas id="rule-token-4" width="72" height="72" aria-hidden="true"></canvas><span>邪火 <strong>反向</strong></span></div><div class="rule-item"><canvas id="rule-token-5" width="72" height="72" aria-hidden="true"></canvas><span>病菌 <strong>冻结</strong></span></div></div></section>
+<p class="rule-note">碰到扣 15 分，漏接不扣分</p>
+<p class="rule-control">拖动瓦猫或按 <kbd>←</kbd> <kbd>→</kbd> 移动</p>
+<details class="rule-details"><summary>详细规则</summary><div>
+<p>30 秒内达到 200 分即「守福成功」，300 分赢得「福满屋脊」。分数最低为 0 分。</p>
+<p>乌云减速 3 秒；蓝黑色邪火使方向反转 2.5 秒（拖动也会反向）；病菌冻结 1 秒。</p>
+<p>碰到邪气后有 1.5 秒保护。负面效果不叠加，新效果替换旧效果。</p>
+<p>也可点击目标位置、按住屏幕左右按钮，或用 A / D 移动。游戏中按空格或点击“暂停”可暂停。</p>
+</div></details></div><p id="summary" hidden></p><button id="start" class="primary">开始守福</button><a class="return" href="index.html#courtyard">回到院落</a></section></div>
+<nav class="controls" aria-label="移动控制"><button id="left" aria-label="向左移动">◀</button><span>接住福气 · 避开邪气</span><button id="right" aria-label="向右移动">▶</button></nav></main>
+<footer>民俗寓意互动体验 · 支持拖动瓦猫或按住左右按钮</footer><script src="assets/scripts/roof-engine.js?v=20261228images1"></script><script src="assets/scripts/roof-blessings.js?v=20261228images1"></script><script src="assets/scripts/background-music.js?v=20261228images1" data-music="general"></script><link rel="stylesheet" href="assets/styles/responsive.css?v=20261228images1"><link rel="stylesheet" href="assets/styles/roof-mobile.css?v=20261228images1"></body></html>
